@@ -1,10 +1,5 @@
 # Organizer Portal
 
-## Category Input
-
-### Inputs from User
-### State Variables
-
 ## Judge Information Input
 
 ### Inputs from User
