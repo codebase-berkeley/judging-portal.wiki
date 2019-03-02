@@ -14,5 +14,7 @@
 ### State Variables
 
 `tablenum`: this component takes in the number of tables that the user inputs
+
 `clusternum`: this component takes in the number of clusters that the user inputs
+
 `wavenum`: this component takes in the number of waves of judges that the user inputs
