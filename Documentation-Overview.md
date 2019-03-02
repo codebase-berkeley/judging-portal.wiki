@@ -2,7 +2,7 @@ Welcome to the judging-portal wiki!
 
 # Organizer Portal
 
-Parth needs to add shit to this.
+## slsdk
 
 # Judge Portal
 
