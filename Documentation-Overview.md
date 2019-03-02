@@ -2,7 +2,6 @@ Welcome to the judging-portal wiki!
 
 # Organizer Portal
 
-## slsdk
 
 # Judge Portal
 
