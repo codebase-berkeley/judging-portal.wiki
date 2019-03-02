@@ -12,3 +12,7 @@
 
 
 ### State Variables
+
+`tablenum`:
+`clusternum`:
+`wavenum`:
