@@ -9,7 +9,11 @@
 ### State Variables
 
 `curr_name`: In this component, we store the judge name inputted by the user. 
-'names': a list of judge names inputted by the user.
-'selected' stores the api name selected by the user.
-'info': a list of tuples that stores the name of the judge and their corresponding api category. 
-'count': tracks the index of the tuple to determine the color.
+
+`names`: a list of judge names inputted by the user.
+
+`selected` stores the api name selected by the user.
+
+`info`: a list of tuples that stores the name of the judge and their corresponding api category. 
+
+`count`: tracks the index of the tuple to determine the color.
