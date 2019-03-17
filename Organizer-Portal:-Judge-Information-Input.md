@@ -5,9 +5,9 @@ This page allows the organizer to match a judge to the API they will be judging.
 
 ### Inputs from User
 
-`name input`: In this component, the user will input the judge's name through an input field. We will add this input to a list of tuples in order to pair each judge name to his/her corresponding API.
+`name`: the judge's name
 
-`api input`: In this component, the user will select an API from a dropdown list that corresponds with the judge name.
+`api`: the API the organizer selects from a dropdown list that corresponds to a certain judge
 
 ### State Variables
 
