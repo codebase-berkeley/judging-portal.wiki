@@ -1,10 +1,10 @@
 # Judge Information Input
 
-###Description
+### Description
 
 The judge login page and an instructions page. 
 
-###Components
+### Components
 
 `JudgeLogin`: the login page for the judge to access the portal. 
 
