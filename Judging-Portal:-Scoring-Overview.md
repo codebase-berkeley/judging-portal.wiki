@@ -13,3 +13,8 @@ This page is intended to display either the list of scored projects or unscored 
 `showUnscored`: a boolean that indicates whether the unscoredList is displayed, defaulted to true (unscored)
 
 `judgeID`: a number unique to the judge viewing the list of projects to score
+
+### Functions
+`fetchUnscored()`: This is a helper function that sets the state of `renderedList` to `unscoredList` when the button is clicked to show the list of unscored projects.
+
+`fetchScored()`: This is a helper function that sets the state of `renderedList` to `scoredList` when the button is clicked to show the list of scored projects.
