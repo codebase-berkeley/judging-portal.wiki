@@ -4,6 +4,8 @@ These api routes can be found in `server/index.js`
 
 `/api/projects`: A call to this api queries every project's numerical ID, name, github url, categories it's getting scored for, table number, and wave from the projects table.
 
+`/api/apis`: A call to this api queries the name and type of every judging category from the apis table.
+
 `/api/project-tables-waves`: A call to this api queries the name, wave, and table name of every project from the projects table.
 
 `/api/scored/judge/:judgeId`: A call to this api queries the numerical ID, name, the applicable categories, github url, table name, wave, and score(s) of every _scored_ project a particular judge has to judge from the projects table joined with the scores table by the project ID. By calling `DISTINCT ON (projects.projectID)`, it is guaranteed that only unique projects will be returned. The judge ID passed into the query filters for the projects assigned to the particular judge.
