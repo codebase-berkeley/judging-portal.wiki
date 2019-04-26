@@ -24,7 +24,7 @@ These tables are defined in `server/db/portal.sql`
 |  `judgeId`|   INTEGER| This allows us to REFERENCE the judges table using the judgeId as foreign key.|
 |  `projectId`|   INTEGER| This allows us to REFERENCE the projects table using the projectID as foreign key.|
 |  `category`|   VARCHAR| This is the category the score in the following column is assigned for.|
-|  `score`|   INTEGER| This is a numeric value between 0 and 5 given to this project by this judge for this category.|
+|  `score`|   INTEGER| This is a numeric value between 0 and 5 given to the project by the judge for the category of a particular row.|
 
 ## Projects Table
 |Column Name   |Type         |Description                 |
