@@ -11,3 +11,5 @@ This page is intended to display either the list of scored projects or unscored 
 `unscoredList`: a list that stores the projects that have not been scored
 
 `showUnscored`: a boolean that indicates whether the unscoredList is displayed, defaulted to true (unscored)
+
+`judgeID`: a number unique to the judge viewing the list of projects to score
