@@ -6,10 +6,10 @@ These tables are defined in `server/db/portal.sql`
 |--------------|-------------|----------------------------|
 |  `project_id`|   SERIAL PRIMARY KEY| This is a unique numerical identifier automatically generated for each project.|
 |  `name` | VARCHAR | name of the project |
-| github | VARCHAR | github repo URL of the project | 
-|  categories | VARCHAR[] | a list of all the categories that this project is set to be judged for. Includes each of the general categories |
-|  tableName | VARCHAR | table of this project |
-|  wave | INTEGER | wave number during which this project will be judged |
+| `github` | VARCHAR | github repo URL of the project | 
+|  `categories` | VARCHAR[] | a list of all the categories that this project is set to be judged for. Includes each of the general categories |
+|  `tableName` | VARCHAR | table of this project |
+|  `wave` | INTEGER | wave number during which this project will be judged |
 
 
 ## Judges Table
