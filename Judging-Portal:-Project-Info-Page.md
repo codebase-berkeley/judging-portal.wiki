@@ -1,13 +1,17 @@
 ### Inputs from User
 
-`example input`: In this component, the user will input blah through entering a number in the input field. We will use this input to calculate blah.
+`score`: In this component, the judge will scores for each of the categories through entering a number in the input field. We will use this input to calculate the final rankings of the hackathon.
 
 ### State Variables
 
-`example_state`: In this component, we store blah in the `example_state`. We set the state in the `example_function` by blah blah blah.
+`judgeId`: In this component, we store judge id. We set the state in `componentDidMount` and use it to navigate back to the scoring overview page for the specific judge.
+`projectId`: In this component, we store the project id. We set the state in `componentDidMount` and use to store the scores the judges input into the correct project for scoring.
+`scores`: In this component, we store the scores that the judges input in a dictionary (because there may be multiple scoring categories). We set the state when the judge enters a score into the scoring fields.
 
 ### Functions
 
-`example_function(example_parameter)`: In this function, we take `example_parameter` and blah blah blah blah. We then call the helper function, `another_example_function`.
+`changeScore(category, score)`: This is a helper function that changed the score of the specified category. This updates the state variable `scores`.
 
-`another_example_function(example_parameter)`: This is a helper function that calculates blah blah and returns it back to the function blah.
+`updateScore()`: This function calls `putScore` for each other categories scored and `routeToPrev`. It is called when the judge clicks the back button.
+
+`putScore(category)`: This function puts (updates) SQL database to reflect the judge's scoring of the project in the categories.
