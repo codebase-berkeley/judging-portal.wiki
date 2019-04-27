@@ -22,7 +22,8 @@ These tables are defined in `server/db/portal.sql`
 ## APIs Table
 |Column Name   |Type         |Description                 |
 |--------------|-------------|----------------------------|
-|  `blah`|   blah| blah blah blah.|
+|  `name`|   VARCHAR| This is the name of the API being judged, structured as such: '{API Category}: {API Name}', where {API Category} is either API or GC (for general category). An example would be 'API: CodeBase', or 'GC: Best Mobile'. |
+|  `type`|   VARCHAR| This is the type of the API being judged, taking on the value of 'API' or 'GC'.|
 
 ## Scores Table
 |Column Name   |Type         |Description                 |
