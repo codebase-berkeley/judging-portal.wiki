@@ -1,13 +1,11 @@
-### Inputs from User
-
-`example input`: In this component, the user will input blah through entering a number in the input field. We will use this input to calculate blah.
-
 ### State Variables
 
-`example_state`: In this component, we store blah in the `example_state`. We set the state in the `example_function` by blah blah blah.
+`winners`: In this component, we store the result of querying `/api/winners` in the `winners` JSON. We set the state in the `componentDidMount` function. The JSON maps each category to a list of projects sorted by their respective scores.
+
+`dropdownButtons`: We store the list of dropdown buttons for each collapsible in this array. Each dropdown button initially points up and upon clicking the collapsible, we point the button upwards by changing this state variable.
 
 ### Functions
 
-`example_function(example_parameter)`: In this function, we take `example_parameter` and blah blah blah blah. We then call the helper function, `another_example_function`.
+`flipButtonUp(i)`: This callback function is passed down to the child component `WinnerCollapsible`. we take the `i`th button in our list of dropDownButtons and flip its orientation pointing up, resetting the state variable `dropdownButtons`. 
 
-`another_example_function(example_parameter)`: This is a helper function that calculates blah blah and returns it back to the function blah.
+`flipButtonDown(i)`: This callback function is passed down to the child component `WinnerCollapsible`. we take the `i`th button in our list of dropDownButtons and flip its orientation pointing down, resetting the state variable `dropdownButtons`. 
