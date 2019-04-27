@@ -11,7 +11,9 @@ These tables are defined in `server/db/portal.sql`
 ## Judges Table
 |Column Name   |Type         |Description                 |
 |--------------|-------------|----------------------------|
-|  `blah`|   blah| blah blah blah.|
+|  `judgeId`|   SERIAL PRIMARY KEY| This is a unique numerical identifier automatically generated for each judge.|
+|  `name`|   VARCHAR| This displays the name of each judge.|
+|  `API`|   VARCHAR| This displays the API that judge is using (General Categories means no specific API).|
 
 ## APIs Table
 |Column Name   |Type         |Description                 |
