@@ -26,7 +26,7 @@ These api routes can be found in `server/index.js`
 
 ## POST Requests
 
-
+`/api/assignjudges`: A call to this endpoint sorts through and finds all the judges, categories/apis, and projects in their respective tables. The helper function `getApiMapping` takes in a list of 2 JSON objects (apis and judges) and creates a new JSON that maps each api to a list of judges that are responsible for judging that category/api. This mapping is then used to assign a judge to each category that a project is required to be judged for. For example, is a project is to be judged for 2 APIs, Google Vision and Amazon Web, and 2 general categories, Best App and Best Hack, then the project would be assigned 3 judges (one general category judge would be assigned to both general categories and one api judge to each api). This function assumes that for any project, each of it categories will only be assigned one judge. The function then posts a row for each judge to each project's categories in the scores table.
 
 ## PUT Requests
 
