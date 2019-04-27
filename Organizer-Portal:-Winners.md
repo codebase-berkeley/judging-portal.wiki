@@ -9,3 +9,5 @@
 `flipButtonUp(i)`: This callback function is passed down to the child component `WinnerCollapsible`. we take the `i`th button in our list of dropDownButtons and flip its orientation pointing up, resetting the state variable `dropdownButtons`. 
 
 `flipButtonDown(i)`: This callback function is passed down to the child component `WinnerCollapsible`. we take the `i`th button in our list of dropDownButtons and flip its orientation pointing down, resetting the state variable `dropdownButtons`. 
+
+`getWinners`: This function queries the api at the endpoint of `/api/winners`
