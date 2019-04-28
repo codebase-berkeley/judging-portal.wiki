@@ -30,14 +30,15 @@ These api routes can be found in `server/index.js`
 
 `/api/projects`: A call to this endpoint will insert a row into the "projects" table for every project contained in the request body. Each row has a project's name and its corresponding submission URL and category.
 
-`/api/judginfo`: A call to this endpoint will insert a row into the "judges" table for every judge contained in the request body. Each row has a judge's name and corresponding API that he/she is judging for. If a judge is judging multiple APIs, he/she will have multiple entires in the "judges" table, one corresponding to each of those APIs.
+`/api/judginfo`: A call to this endpoint will insert a row into the "judges" table for every judge contained in the request body. Each row has a judge's name and corresponding API that he/she is judging for. If a judge is judging multiple APIs, he/she will have multiple entries in the "judges" table, one corresponding to each of those APIs.
 
 `/api/assignjudges`: A call to this endpoint sorts through and finds all the judges, categories/apis, and projects in their respective tables. The helper function `getApiMapping` takes in a list of 2 JSON objects (apis and judges) and creates a new JSON that maps each api to a list of judges that are responsible for judging that category/api. This mapping is then used to assign a judge to each category that a project is required to be judged for. For example, is a project is to be judged for 2 APIs, Google Vision and Amazon Web, and 2 general categories, Best App and Best Hack, then the project would be assigned 3 judges (one general category judge would be assigned to both general categories and one api judge to each api). This function assumes that for any project, each of it categories will only be assigned one judge. The function then posts a row for each judge to each project's categories in the scores table.
 
 `/api/deletejudge`: A call to this endpoint will delete a row from the "judges" table. The row deleted will be the one that matches the judge name and API contained in the request body. 
 
 ## PUT Requests
+'/api/projects': A call to this endpoint will update projects in the projects table with a new wave number, unique project ID, and a table number. 
 
-
+`/api/scoreupdate/judge/:judgeId/project/:projectId/category/:category': A call to this endpoint will update the score for a project with the given `projectId` for a certain category designated by `category` in the scores table. 
 
 ## DELETE Requests
