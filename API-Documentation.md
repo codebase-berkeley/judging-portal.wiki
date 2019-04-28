@@ -39,6 +39,6 @@ These api routes can be found in `server/index.js`
 ## PUT Requests
 '/api/projects': A call to this endpoint will update projects in the projects table with a new wave number, unique project ID, and a table number. 
 
-`/api/scoreupdate/judge/:judgeId/project/:projectId/category/:category': A call to this endpoint will update the score for a project with the given `projectId` for a certain category designated by `category` in the scores table. 
+`/api/scoreupdate/judge/:judgeId/project/:projectId/category/:category`: A call to this endpoint will update the score for a project with the given `projectId` for a certain category designated by `category` in the scores table. 
 
 ## DELETE Requests
