@@ -4,8 +4,8 @@ Welcome to the judging-portal wiki!
 1. install `node`
 2. install `postgres` with `brew install postgres` and `brew services start postgresql`
 3. initialize database with `psql -f db/portal.sql -U postgres` in root
-4. `npm start` in root
-5. `npm start` in `client/`
+4. `npm i & npm start` in root
+5. `npm i & npm start` in `client/`
 
 ## Deployment Instructions:
 1. if you don't have `heroku` installed, run `sudo npm install heroku -g`.
