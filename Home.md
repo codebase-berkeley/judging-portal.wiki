@@ -3,7 +3,7 @@ Welcome to the judging-portal wiki!
 ## Local Dev Setup:
 1. install `node`
 2. install `postgres` with `brew install postgres` and `brew services start postgresql`
-3. initialize database with `psql -f db/portal.sql -U postgres`
+3. initialize database with `psql -f db/portal.sql -U postgres` in root
 4. `npm start` in root
 5. `npm start` in `client/`
 
